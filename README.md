@@ -10,6 +10,9 @@ I turn technology into business growth. For **15+ years**, I've architected and 
 
 💡 *My life motto:* **“SHIP UGLY FIRST”**
 
+[![Website](https://img.shields.io/badge/ckgiri.com-website-ff6b35?style=flat-square)](https://ckgiri.com)
+[![Blog](https://img.shields.io/badge/Blog-read-ff6b35?style=flat-square)](https://ckgiri.com/posts)
+[![Books](https://img.shields.io/badge/Books-4-ff6b35?style=flat-square)](https://ckgiri.com/books)
 [![JSONPilot](https://img.shields.io/badge/JSONPilot-live-2ea44f?style=flat-square)](https://jsonpilot.com)
 [![SMTP Checker](https://img.shields.io/badge/SMTP_Checker-live-2ea44f?style=flat-square)](https://smtpchecker.com)
 [![Loremly](https://img.shields.io/badge/Loremly-live-2ea44f?style=flat-square)](https://loremly.com)
@@ -67,6 +70,44 @@ Tests any SMTP server: connection, SSL/TLS, login and a test email, showing ever
 #### [Loremly](https://loremly.com)
 Lorem Ipsum and placeholder content generator.<br>
 16 generators, output as text, HTML, Markdown, JSON or JSX, themed styles and a free REST API.
+
+#### [BucketFox](https://github.com/bucketfox/bucketfox) 🦊
+A friendly, open-source browser for your cloud storage.<br>
+Browse, upload, preview and share files in your own S3 bucket. Your keys stay in your browser. Azure Blob and Google Cloud Storage next.
+
+---
+
+## 📚 Books
+
+> Short, practical books on building, shipping and growing. All on Amazon Kindle.
+
+#### [Ship Ugly First](https://ckgiri.com/books/ship-ugly-first)
+*The Courage to Build Before You're Ready*<br>
+"Your idea doesn't need to be perfect. It needs to exist."
+
+#### [The Ugly Mindset](https://ckgiri.com/books/the-ugly-mindset)
+*Why Imperfect Action Creates Extraordinary Results*<br>
+"Stop waiting to feel ready. Start before you are."
+
+#### [The Quiet Moat](https://ckgiri.com/books/the-quiet-moat)
+*Silently Build What Others Cannot Copy*<br>
+"Everything visible gets copied. What will you build that can't be?"
+
+#### [Chase Boring Wealth](https://ckgiri.com/books/chase-boring-wealth)
+*Why the Fastest Way to Get Rich Is to Go Slow*<br>
+"Everyone wants to get rich fast. Almost nobody does."
+
+---
+
+## ✍️ Latest Writing
+
+- [Why the Fastest Way to Get Rich Is to Go Slow](https://ckgiri.com/posts/why-the-fastest-way-to-get-rich-is-to-go-slow)
+- [In the Age of AI, Everything Visible Gets Copied. What Can't Be?](https://ckgiri.com/posts/everything-visible-gets-copied)
+- [The Right Moment Is Not Coming. I Wrote a Book About Starting Anyway](https://ckgiri.com/posts/the-right-moment-is-not-coming)
+- [Why I Wrote Ship Ugly First: The Rule That Built My Career](https://ckgiri.com/posts/why-i-wrote-ship-ugly-first)
+- [How I Built ckgiri.com](https://ckgiri.com/posts/how-i-built-ckgiri-com)
+
+👉 **[Read all posts on ckgiri.com](https://ckgiri.com/posts)** · [RSS](https://ckgiri.com/posts/rss.xml)
 
 ---
 
@@ -204,6 +245,8 @@ Small, focused libraries for the JavaScript and TypeScript ecosystem, all built 
 ## 🤝 Let's Connect
 
 Always happy to talk about **technology leadership**, **eCommerce modernisation**, **cloud & platform architecture**, **AI adoption** and **building SaaS products**.
+
+📧 **[hello@ckgiri.com](mailto:hello@ckgiri.com)** · 🌐 **[ckgiri.com](https://ckgiri.com)** · 📦 **[npmjs.com/~ckgiri](https://www.npmjs.com/~ckgiri)**
 
 <sub>Issues and contributions are welcome on any repo.</sub>
 
