@@ -12,7 +12,7 @@ I turn technology into business growth. For **15+ years**, I've architected and 
 
 [![Website](https://img.shields.io/badge/ckgiri.com-website-ff6b35?style=flat-square)](https://ckgiri.com)
 [![Blog](https://img.shields.io/badge/Blog-read-ff6b35?style=flat-square)](https://ckgiri.com/posts)
-[![Books](https://img.shields.io/badge/Books-4-ff6b35?style=flat-square)](https://ckgiri.com/books)
+[![Books](https://img.shields.io/badge/Books-6-ff6b35?style=flat-square)](https://ckgiri.com/books)
 [![JSONPilot](https://img.shields.io/badge/JSONPilot-live-2ea44f?style=flat-square)](https://jsonpilot.com)
 [![SMTP Checker](https://img.shields.io/badge/SMTP_Checker-live-2ea44f?style=flat-square)](https://smtpchecker.com)
 [![Loremly](https://img.shields.io/badge/Loremly-live-2ea44f?style=flat-square)](https://loremly.com)
@@ -80,6 +80,14 @@ Browse, upload, preview and share files in your own S3 bucket. Your keys stay in
 ## 📚 Books
 
 > Short, practical books on building, shipping and growing. All on Amazon Kindle.
+
+#### [The CTO Mindset](https://ckgiri.com/books/the-cto-mindset)
+*How Great Technology Leaders Think*<br>
+"Great engineers get promoted. Great leaders learn to think differently."
+
+#### [The Cost of Clever](https://ckgiri.com/books/the-cost-of-clever)
+*Why Smart Teams Build Expensive Problems*<br>
+"Not every clever idea is a good idea. And not every problem needs a clever solution."
 
 #### [Ship Ugly First](https://ckgiri.com/books/ship-ugly-first)
 *The Courage to Build Before You're Ready*<br>
