@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-label="CK Giri, Technology Leader and Solution Architect. 15+ years in technology, 4 live products, 6 published books, 25+ npm packages.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#1e2a4a"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6b35"/><stop offset="1" stop-color="#ffb347"/></linearGradient>
+<pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+<clipPath id="r"><rect width="1200" height="400" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#r)" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1200" height="400" fill="url(#bg)"/>
+<rect width="1200" height="400" fill="url(#g)"/>
+<circle cx="1090" cy="50" r="190" fill="#ff6b35" opacity=".13"/>
+<circle cx="1090" cy="50" r="115" fill="#ff6b35" opacity=".16"/>
+<rect width="1200" height="8" fill="url(#ac)"/>
+<text x="64" y="118" font-size="72" font-weight="700" fill="#fff">CK Giri</text>
+<text x="66" y="168" font-size="31" font-weight="600" fill="#ff9a62">Technology Leader and Solution Architect</text>
+<text x="66" y="212" font-size="24" fill="#c3cde0">Platforms That Scale  ·  Teams That Deliver  ·  Products Customers Actually Use</text>
+<path d="M66 250H1134" stroke="#fff" stroke-opacity=".16"/>
+<g font-size="46" font-weight="700" fill="#fff"><text x="66" y="318">15+</text><text x="346" y="318">4</text><text x="626" y="318">6</text><text x="906" y="318">25+</text></g>
+<g font-size="22" fill="#a9b6cf"><text x="66" y="354">years in technology</text><text x="346" y="354">live products</text><text x="626" y="354">published books</text><text x="906" y="354">npm packages</text></g>
+</g>
+</svg>
